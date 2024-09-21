@@ -19,7 +19,8 @@ only error and fatal messages are logged.
 `--info`: This is the default logging level. This option is provided for completeness. With this logging level, fatal, error, and info
 messages are logged.
 
-`--out [fileName]` or `--out=[fileName]`: Changes the logging file from the default of `~/jsdr.log` to the specified fileName.
+`--out [fileName]` or `--out=[fileName]`: Changes the logging file from the default of `~/jsdr.log` to the specified fileName. If the fileName
+is specified as "stdout", then log messages are output to Stdout.
 
 ### Logging Levels
 
