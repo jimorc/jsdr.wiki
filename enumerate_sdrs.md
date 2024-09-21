@@ -51,5 +51,7 @@ terminates due to an unexpected error condition.
 
 `--help`: Prints a short usage message including information on the other options.
 
-`--out [log file name]` or `--out=[log file name]`: Changes the log file name from the default: `~/enumerate_sdrs.log` to the specified log file.
+`--out [log file name]` or `--out=[log file name]`: Changes the log file name from the default: `~/enumerate_sdrs.log` to the specified log file.  If the fileName
+is specified as "stdout", then log messages are output to Stdout.
+
 
